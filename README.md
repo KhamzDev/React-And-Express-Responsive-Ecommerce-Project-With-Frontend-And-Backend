@@ -36,7 +36,7 @@ In your first terminal, navigate to the `back-end` folder and start the server:
 ```bash
 cd back-end
 npm install
-npm start
+npm run start:dev
 ```
 The server will run on http://localhost:3000.
 
@@ -46,7 +46,7 @@ In your second terminal, navigate to the `front-end` folder and start the develo
 ```bash
 cd front-end
 npm install
-npm start
+npm run dev
 ```
 The React app will open in your browser (usually at http://localhost:3001 or http://localhost:5173).
 
